@@ -1,0 +1,63 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PredatorPreySim.MainWindow"
+        Title="Predator Prey Simulation"
+        Width="850" Height="650"
+        CanResize="False"
+        Background="#1a1a2e">
+
+    <DockPanel>
+
+        <!-- Right side panel -->
+        <StackPanel DockPanel.Dock="Right" Width="180" Margin="10"
+                    VerticalAlignment="Top">
+
+            <TextBlock Text="PREDATOR PREY" Foreground="#e0e0e0"
+                       FontSize="14" FontWeight="Bold" Margin="0,0,0,20"/>
+
+            <TextBlock Text="Population" Foreground="#888" FontSize="11" Margin="0,0,0,6"/>
+
+            <TextBlock x:Name="PreyCountLabel"
+                       Text="Prey: 0"
+                       Foreground="#4fc3f7"
+                       FontSize="13" Margin="0,0,0,4"/>
+
+            <TextBlock x:Name="PredatorCountLabel"
+                       Text="Predators: 0"
+                       Foreground="#ef9a9a"
+                       FontSize="13" Margin="0,0,0,4"/>
+
+            <TextBlock x:Name="GenerationLabel"
+                       Text="Tick: 0"
+                       Foreground="#888"
+                       FontSize="11" Margin="0,20,0,0"/>
+
+            <TextBlock Text="History" Foreground="#888" FontSize="11" Margin="0,20,0,6"/>
+
+            <Canvas x:Name="GraphCanvas"
+                    Width="160" Height="80"
+                    Background="#0d0d1a"/>
+
+            <!-- Graph legend -->
+            <StackPanel Orientation="Horizontal" Margin="0,6,0,0" Spacing="10">
+                <StackPanel Orientation="Horizontal" Spacing="4">
+                    <Border Width="12" Height="2" Background="#4fc3f7" VerticalAlignment="Center"/>
+                    <TextBlock Text="Sheep" Foreground="#4fc3f7" FontSize="10"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="4">
+                    <Border Width="12" Height="2" Background="#ef9a9a" VerticalAlignment="Center"/>
+                    <TextBlock Text="Wolves" Foreground="#ef9a9a" FontSize="10"/>
+                </StackPanel>
+            </StackPanel>
+
+        </StackPanel>
+
+        <!-- Main simulation canvas -->
+        <Canvas x:Name="SimCanvas"
+                Background="#0d0d1a"
+                HorizontalAlignment="Stretch"
+                VerticalAlignment="Stretch"/>
+
+    </DockPanel>
+
+</Window>
